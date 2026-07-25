@@ -18,4 +18,4 @@ A responsive personal portfolio website built using HTML, CSS and JavaScript.
 
 ## Live Demo
 
-Paste your GitHub Pages link here
+https://nishthagarg079-ai.github.io/portfolio
